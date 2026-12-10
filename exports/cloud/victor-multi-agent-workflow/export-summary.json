@@ -1,0 +1,70 @@
+{
+  "repoUrl": "https://github.com/VictorM21/victor-multi-agent-workflow",
+  "exportedAt": "2026-12-10T15:47:59Z",
+  "listCloudAgents": {
+    "includeArchived": true,
+    "limit": 200,
+    "offset": 0,
+    "hasMore": false,
+    "totalMatched": 1,
+    "returned": 1
+  },
+  "agents_found": 1,
+  "transcripts_exported": 0,
+  "agents": [
+    {
+      "bcId": "bc-03336f65-8e4c-59ab-8fea-2d470125175d",
+      "name": "Export multi-agent workflow",
+      "branchName": null,
+      "repoUrl": "https://github.com/VictorM21/victor-multi-agent-workflow",
+      "status": "RUNNING",
+      "setupStatus": null,
+      "source": "internal",
+      "visibility": "user",
+      "originalModelName": null,
+      "owningUser": 326286504,
+      "owningServiceAccount": null,
+      "isArchived": false,
+      "isKilled": false,
+      "createdAtMs": 1796917575504,
+      "updatedAtMs": 1796917588752,
+      "lastMessageActivityAtMs": 1796917576673,
+      "privateWorkerId": null,
+      "usePrivateWorker": false,
+      "sourceDetails": null,
+      "url": "https://cursor.com/agents/bc-03336f65-8e4c-59ab-8fea-2d470125175d",
+      "owningUserEmail": "makanjuvictor@outlook.com",
+      "owningUserName": "OLUSEGUN MAKANJU"
+    }
+  ],
+  "errors": [
+    {
+      "step": "batch-fetch-details",
+      "bcId": "bc-03336f65-8e4c-59ab-8fea-2d470125175d",
+      "includeTranscripts": true,
+      "error": "not found or not accessible",
+      "attempts": 3,
+      "runDirectories": [
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-46-41Z-2ee4",
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-46-53Z-c655",
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-47-33Z-6d68"
+      ]
+    },
+    {
+      "step": "batch-fetch-details",
+      "bcId": "bc-a7fd3033-d31c-4155-884a-5835798ecc5f",
+      "note": "treeRootBcId / placementScopeBcId from environment-info egress.scope; not returned by list-cloud-agents",
+      "includeTranscripts": true,
+      "error": "not found or not accessible",
+      "attempts": 1,
+      "runDirectories": [
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-47-07Z-193a"
+      ]
+    }
+  ],
+  "notes": [
+    "list-cloud-agents with includeArchived=true limit=200 returned exactly 1 agent (this export run).",
+    "batch-fetch-details includeTranscripts=true failed for the listed bcId on every attempt.",
+    "This run has no linked Cursor environment (environment-info.environment=null); listing was scoped to the repository."
+  ]
+}

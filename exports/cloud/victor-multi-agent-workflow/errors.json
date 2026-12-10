@@ -1,0 +1,27 @@
+{
+  "errors": [
+    {
+      "step": "batch-fetch-details",
+      "bcId": "bc-03336f65-8e4c-59ab-8fea-2d470125175d",
+      "includeTranscripts": true,
+      "error": "not found or not accessible",
+      "attempts": 3,
+      "runDirectories": [
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-46-41Z-2ee4",
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-46-53Z-c655",
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-47-33Z-6d68"
+      ]
+    },
+    {
+      "step": "batch-fetch-details",
+      "bcId": "bc-a7fd3033-d31c-4155-884a-5835798ecc5f",
+      "note": "treeRootBcId / placementScopeBcId from environment-info egress.scope; not returned by list-cloud-agents",
+      "includeTranscripts": true,
+      "error": "not found or not accessible",
+      "attempts": 1,
+      "runDirectories": [
+        "/tmp/cursor/cloud-agent-transcripts/2026-12-10T15-47-07Z-193a"
+      ]
+    }
+  ]
+}
